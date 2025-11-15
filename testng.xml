@@ -1,0 +1,16 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="DemoWebShop Suite">
+<listeners>
+<listener class-name="utils.ReportListener"/>
+</listeners>
+
+    <test name="E-Commerce Flow">
+        <classes>
+                <class name="tests.Test_HomeCategories"/>
+                 <class name="tests.Test_AddToCart"/>
+                  <class name="tests.Test_CartCheckout"/>  
+        	<class name="tests.Test_RegistrationNegative"/>
+            
+        </classes>
+    </test>
+</suite>
